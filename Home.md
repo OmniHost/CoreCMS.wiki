@@ -3,8 +3,5 @@ CoreCMS manual
 
 
 ## For developers
-Developer-guide
+CoreCMS Developer Manual
 
-## Additional Info
-What is MVC?
-What Are Modules?
